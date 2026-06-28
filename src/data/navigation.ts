@@ -8,7 +8,7 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 export const SOCIAL_LINKS: SocialLink[] = [
-  { label: 'GitHub', href: 'https://github.com/sadmansakib', icon: 'Github' },
+  { label: 'GitHub', href: 'https://github.com/sad-man-sakib', icon: 'Github' },
   { label: 'LinkedIn', href: 'https://linkedin.com/in/sadmansakib', icon: 'Linkedin' },
-  { label: 'Twitter', href: 'https://x.com/sadmansakib', icon: 'Twitter' },
+  { label: 'Email', href: 'mailto:ss1085045@gmail.com', icon: 'Mail' },
 ];
